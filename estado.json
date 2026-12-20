@@ -1,8 +1,6 @@
 {
  "version": 1,
- "checks": {
-  "c:prueba-servicio": 1
- },
+ "checks": {},
  "pendientes": [],
  "tips": []
 }
