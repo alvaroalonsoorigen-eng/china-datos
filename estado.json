@@ -1,7 +1,8 @@
 {
  "version": 1,
  "checks": {
-  "c:vuelos-comprados": "2026-12-26"
+  "c:vuelos-comprados": "2026-12-26",
+  "c:vuelo-zhangjiajie-a-pudong-del-viernes-13-20-20": "2026-12-26"
  },
  "pendientes": [],
  "tips": []
